@@ -1,6 +1,7 @@
 /datum/map_template/ruin/away_site/shady
 	name = "shady asteroid"
-	description = "An asteroid with a hangar carved out inside it. Scans detect an unregistered structure within, with multiple lifeforms present."
+	description = "An asteroid with a hangar carved out inside it. Scans detect an unregistered \
+		structure within, with multiple lifeforms present."
 
 	prefix = "away_site/shady/"
 	suffix = "shady.dmm"
@@ -15,7 +16,8 @@
 
 /singleton/submap_archetype/shady
 	map = "shady asteroid"
-	descriptor = "An asteroid with a hangar carved out inside it. Scans detect an unregistered structure within, with multiple lifeforms present."
+	descriptor = "An asteroid with a hangar carved out inside it. Scans detect an unregistered \
+		structure within, with multiple lifeforms present."
 
 /obj/effect/overmap/visitable/sector/shady
 	name = "shady asteroid"
@@ -26,20 +28,56 @@
 	name = "Entrance Airlock"
 	master_tag = "airlock_shady"
 
-/area/hideout
-	area_flags = AREA_FLAG_HIDE_FROM_HOLOMAP
-	name = "hideout outpost"
+/area/shady_asteroid
+	name = "Mining Installation"
+	area_blurb = "Damp, stagnant air seeks to smother you. This place is utterly decrepit!"
 	icon_state = "outpost_mine_main"
-	requires_power = FALSE
+	area_flags = AREA_FLAG_HIDE_FROM_HOLOMAP | AREA_FLAG_INDESTRUCTIBLE_TURFS
+	base_turf = /turf/simulated/floor/exoplanet/basalt
+	sound_environment = SOUND_AREA_TUNNEL_ENCLOSED
+	generate_dirt = 50
+	requires_power = TRUE
 
-/obj/item/paper/shady/diarypage
-	name = "torn diary page"
-	info = "Some of the guys say they have been hearing a chittering sound from outside the walls lately. Bunch of delusional wimps, its a damn good thing every ship we've hit have been pushovers too. God knows I wouldn't wanna rely on this crew to get out of a hairy situation..."
+/area/shady_asteroid/public
+	name = "Mining Installation - Non-Secure Section"
+	icon_state = "green"
 
-/obj/item/paper/shady/printedmessage
-	name = "printed paper"
-	info = "The target is an Orion Express transport vessel. And get this, our little bird says it has twenty canisters of phoron on it. Onboard security has already been bribed, easy in and out gig for you and your crew. We'll send you their schedule tomorrow, be ready."
+/area/shady_asteroid/east_dock
+	name = "Mining Installation - East Dock"
+	icon_state = "green"
 
-/obj/item/paper/shady/researchpaper
-	name = "paper"
-	info = "About those bones we found when we were carving this place out, I'm finally starting to put them in the right places. Still not sure what the hell it could be though, some sort of spectral eel, possibly. Gonna have to ask the boys to head out to another asteroid and bag one at some point so we can compare the skeletal structure. If they ever get time off from all those phoron heists..."
+/area/shady_asteroid/west_dock
+	name = "Mining Installation - West Dock"
+	icon_state = "green"
+
+/area/shady_asteroid/power
+	name = "Mining Installation - Generator Chamber"
+	icon_state = "yellow"
+
+/area/shady_asteroid/secure
+	name = "Mining Installation - Secure Storage"
+	icon_state = "purple"
+
+/area/shady_asteroid/bunks
+	name = "Mining Installation - Crew Bunks"
+	icon_state = "green"
+
+/area/shady_asteroid/engineering
+	name = "Mining Installation - Technician's Storage"
+	icon_state = "yellow"
+
+/area/shady_asteroid/atmos
+	name = "Mining Installation - Mess and Atmospherics"
+	icon_state = "yellow"
+
+/area/shady_asteroid/mess_hall
+	name = "Mining Installation - Mess Hallway"
+	icon_state = "green"
+
+/area/shady_asteroid/engineering_hall
+	name = "Mining Installation - Technician's Hall"
+	icon_state = "yellow"
+
+/area/shady_asteroid/eva
+	name = "Mining Installation - Exterior"
+	icon_state = "exterior"
