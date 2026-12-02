@@ -317,8 +317,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "cR" = (
 /obj/item/ore/iron{
 	pixel_x = 9;
@@ -345,6 +344,9 @@
 /turf/simulated/floor/exoplanet/basalt,
 /area/shady_asteroid/eva)
 "dc" = (
+/obj/structure/machinery/power/portgen/basic/advanced{
+	anchored = 1
+	},
 /turf/simulated/floor/plating,
 /area/shady_asteroid/power)
 "df" = (
@@ -358,8 +360,7 @@
 /turf/simulated/floor/tiled/ridged,
 /area/shady_asteroid/mess_hall)
 "dj" = (
-/turf/simulated/wall/shuttle/raider,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/wall/shuttle/raider)
 "dr" = (
 /turf/simulated/floor/tiled/techmaint,
 /area/shady_asteroid/power)
@@ -728,8 +729,7 @@
 	dir = 4;
 	blocked = 1
 	},
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "gF" = (
 /obj/item/ore/iron{
 	pixel_x = 6;
@@ -921,8 +921,7 @@
 /obj/structure/bed/stool/chair/office/dark{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "iC" = (
 /obj/structure/platform/ledge/dark,
 /obj/structure/platform/ledge/dark{
@@ -1020,8 +1019,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "ji" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
@@ -1210,15 +1208,13 @@
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "kD" = (
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/structure/machinery/floodlight/randomcharge{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "kG" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/straight/east_west,
@@ -1331,8 +1327,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "lD" = (
 /obj/structure/railing/mapped{
 	dir = 4
@@ -1426,8 +1421,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "mB" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 9
@@ -1617,8 +1611,7 @@
 	dir = 1
 	},
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "of" = (
 /obj/effect/floor_decal/industrial/outline/operations,
 /turf/simulated/floor/tiled/dark/full,
@@ -1666,8 +1659,7 @@
 	req_access = null
 	},
 /obj/structure/cable/green/knot/south,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "oB" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/knot/east,
@@ -1904,8 +1896,7 @@
 	dir = 4
 	},
 /obj/structure/cable/green/straight/east_west,
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "qO" = (
 /obj/structure/structural_support,
 /obj/structure/railing/mapped{
@@ -2292,8 +2283,7 @@
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/straight/east_west,
 /obj/structure/cable/green/corner/north_west,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "ut" = (
 /obj/structure/platform_deco/ledge/dark,
 /turf/simulated/floor/exoplanet/abyss,
@@ -2817,8 +2807,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "zI" = (
 /obj/item/ore/iron{
 	pixel_x = 8;
@@ -2893,8 +2882,7 @@
 	dir = 8
 	},
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Ad" = (
 /obj/structure/machinery/light/small/red{
 	dir = 8
@@ -2936,8 +2924,7 @@
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "Ax" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 10
@@ -2996,13 +2983,11 @@
 	},
 /obj/structure/extinguisher_cabinet/west,
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "Bb" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/corner/south_east,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Bf" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/machinery/floodlight/randomcharge,
@@ -3031,8 +3016,7 @@
 /obj/structure/machinery/light/small/red{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "Br" = (
 /obj/effect/floor_decal/industrial/hatch/operations,
 /obj/structure/machinery/door/blast/regular{
@@ -3164,8 +3148,7 @@
 "CO" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/straight/east_west,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "CP" = (
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 8
@@ -3340,8 +3323,7 @@
 /obj/structure/bed/stool/chair/office/dark{
 	dir = 4
 	},
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Et" = (
 /obj/item/clothing/head/cone{
 	pixel_x = -32;
@@ -3433,8 +3415,7 @@
 /obj/structure/machinery/door/firedoor/noid/closed{
 	blocked = 1
 	},
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "Ft" = (
 /obj/structure/railing/mapped{
 	dir = 8
@@ -3467,8 +3448,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 8
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "FB" = (
 /obj/effect/floor_decal/spline/plain/brown{
 	dir = 8
@@ -3646,8 +3626,7 @@
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/straight/north_south,
 /obj/structure/cable/green/corner/south_west,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Hq" = (
 /obj/effect/floor_decal/spline/plain/brown{
 	dir = 1
@@ -3720,8 +3699,7 @@
 /obj/structure/machinery/door/firedoor/noid/closed{
 	dir = 4
 	},
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "Ih" = (
 /obj/structure/machinery/light/small/red{
 	dir = 4
@@ -3851,8 +3829,7 @@
 	},
 /obj/structure/table/rack,
 /obj/random/tech_supply,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Jh" = (
 /obj/item/ore/iron{
 	pixel_x = 4;
@@ -3875,8 +3852,7 @@
 /obj/effect/floor_decal/industrial/warning{
 	dir = 1
 	},
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "Jm" = (
 /obj/item/ore/iron{
 	pixel_x = 5;
@@ -4238,8 +4214,7 @@
 	},
 /obj/effect/floor_decal/industrial/outline/yellow,
 /obj/structure/trash_pile,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Mw" = (
 /obj/item/clothing/head/cone{
 	pixel_x = -6;
@@ -4284,9 +4259,6 @@
 /turf/simulated/floor/tiled/dark/full,
 /area/shady_asteroid/power)
 "Na" = (
-/obj/structure/machinery/power/portgen/basic/advanced{
-	anchored = 1
-	},
 /obj/structure/cable/green/knot/west,
 /turf/simulated/floor/plating,
 /area/shady_asteroid/power)
@@ -4782,8 +4754,7 @@
 /area/shady_asteroid/power)
 "Rl" = (
 /obj/effect/map_effect/window_spawner/full/shuttle/raider/grille/firedoor,
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "Rn" = (
 /obj/structure/flora/rock/stalagmite/random,
 /obj/structure/railing/mapped,
@@ -4916,8 +4887,7 @@
 	blocked = 1
 	},
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/tiled/dark/full,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/dark/full)
 "Sg" = (
 /obj/random/loot,
 /obj/structure/table/rack,
@@ -5166,8 +5136,7 @@
 	},
 /obj/structure/table/rack,
 /obj/random/tech_supply,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Ub" = (
 /obj/effect/floor_decal/industrial/warning{
 	dir = 6
@@ -5388,8 +5357,7 @@
 "VW" = (
 /obj/effect/floor_decal/industrial/warning,
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/tiled/techmaint,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/tiled/techmaint)
 "Wc" = (
 /obj/effect/floor_decal/industrial/warning/corner{
 	dir = 4
@@ -5587,8 +5555,7 @@
 "XW" = (
 /obj/structure/lattice/catwalk/indoor,
 /obj/structure/cable/green/straight/north_south,
-/turf/simulated/floor/plating,
-/area/shady_asteroid/engineerng_hall)
+/turf/simulated/floor/plating)
 "Ya" = (
 /obj/structure/platform_deco/ledge/dark{
 	dir = 1
@@ -31622,7 +31589,7 @@ zZ
 zZ
 dA
 AM
-FI
+wT
 tj
 tj
 FI
@@ -31879,7 +31846,7 @@ kf
 sa
 Oh
 AM
-FI
+wT
 FI
 FI
 FI
@@ -32136,7 +32103,7 @@ uq
 zT
 Oh
 AM
-FI
+wT
 FI
 FI
 FI
@@ -32393,7 +32360,7 @@ KX
 zT
 Oh
 AM
-FI
+wT
 tj
 tj
 FI
@@ -32650,7 +32617,7 @@ mk
 zT
 Oh
 AM
-FI
+wT
 tj
 tj
 tj
@@ -32907,7 +32874,7 @@ cd
 zT
 Oh
 AM
-FI
+wT
 tj
 tj
 tj
@@ -33144,8 +33111,8 @@ eb
 zR
 lR
 RQ
-py
-py
+tj
+tj
 aY
 mb
 JQ
