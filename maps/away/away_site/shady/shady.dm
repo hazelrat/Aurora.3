@@ -7,6 +7,7 @@
 	suffix = "shady.dmm"
 
 	sectors = list(ALL_TAU_CETI_SECTORS, ALL_BADLAND_SECTORS, ALL_COALITION_SECTORS, ALL_CRESCENT_EXPANSE_SECTORS)
+	template_flags = TEMPLATE_FLAG_SPAWN_GUARANTEED
 	sectors_blacklist = list(ALL_SPECIFIC_SECTORS)
 	spawn_weight = 1
 	spawn_cost = 1
