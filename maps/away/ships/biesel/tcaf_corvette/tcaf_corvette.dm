@@ -13,6 +13,7 @@
 	)
 
 	sectors = list(ALL_TAU_CETI_SECTORS, SECTOR_VALLEY_HALE)
+	template_flags = TEMPLATE_FLAG_SPAWN_GUARANTEED
 	spawn_weight = 1
 	spawn_weight_sector_dependent = list(
 	SECTOR_TAU_CETI = 2, // Home turf and well-policed
