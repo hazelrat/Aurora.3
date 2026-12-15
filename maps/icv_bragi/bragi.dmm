@@ -1835,6 +1835,10 @@
 	},
 /turf/template_noop,
 /area/space)
+"Tk" = (
+/obj/structure/machinery/stargazer,
+/turf/template_noop,
+/area/space)
 "Tl" = (
 /obj/effect/floor_decal/spline/plain/corner/grey{
 	dir = 1
@@ -1891,10 +1895,6 @@
 	dir = 5
 	},
 /turf/simulated/floor/tiled/gridded,
-/area/space)
-"Uk" = (
-/obj/structure/machinery/stargazer,
-/turf/template_noop,
 /area/space)
 "Up" = (
 /obj/effect/floor_decal/corner/dark_green{
@@ -165447,7 +165447,7 @@ WN
 YH
 YH
 YH
-Uk
+Tk
 YH
 YH
 YH
@@ -225846,7 +225846,7 @@ BC
 lv
 lv
 lv
-BC
+lv
 BC
 BC
 BC
@@ -226108,7 +226108,7 @@ BC
 BC
 YH
 YH
-YH
+MW
 YH
 YH
 YH
@@ -226361,11 +226361,11 @@ lv
 lv
 lv
 BC
-BC
 YH
 YH
 YH
 YH
+WN
 YH
 YH
 YH
@@ -226617,11 +226617,11 @@ WT
 lv
 lv
 lv
-BC
-BC
+WT
 YH
 YH
-MW
+YH
+YH
 MW
 MW
 MW
@@ -226874,11 +226874,11 @@ WT
 lv
 lv
 lv
-BC
-BC
-MW
-WN
-MW
+WT
+YH
+YH
+YH
+YH
 YH
 YH
 YH
@@ -227131,8 +227131,8 @@ WT
 lv
 lv
 lv
-BC
-BC
+WT
+YH
 YH
 YH
 YH
@@ -227388,8 +227388,8 @@ WT
 lv
 lv
 lv
-BC
-BC
+WT
+YH
 YH
 YH
 YH
@@ -227646,8 +227646,8 @@ lv
 lv
 lv
 BC
-BC
-BC
+YH
+YH
 YH
 YH
 YH
@@ -228149,9 +228149,9 @@ WN
 MW
 MW
 MW
-WN
-WN
-WN
+tQ
+tQ
+tQ
 MW
 BC
 BC
@@ -230205,9 +230205,9 @@ MW
 MW
 MW
 MW
-WN
-WN
-WN
+tQ
+tQ
+tQ
 BC
 lv
 lv
@@ -231747,9 +231747,9 @@ MW
 MW
 MW
 MW
-WN
-WN
-WN
+tQ
+tQ
+tQ
 BC
 lv
 lv
@@ -233803,9 +233803,9 @@ WN
 MW
 MW
 MW
-WN
-WN
-WN
+tQ
+tQ
+tQ
 MW
 BC
 BC
