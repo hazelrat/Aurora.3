@@ -564,3 +564,46 @@
 		if(D.key && D.client)
 			drones++
 	return drones >= GLOB.config.max_maint_drones
+
+// Retainers! These should play at least somewhat differently from traditional maintenance drones,
+// but are otherwise just a vaurca-flavoured variant of its parent type.
+/mob/living/silicon/robot/drone/vaurca
+	name = "retainer drone"
+	desc = "It resembles a giant cyborg lobster, and hides precise tooling underneath its mandibles."
+	icon_state = "vaurca_retainer_xakt"
+
+	// They're a little more durable than regular drones.
+	maxhealth = 60
+	health = 60
+
+	can_pull_size = WEIGHT_CLASS_GIGANTIC
+	can_pull_mobs = MOB_PULL_SAME
+
+	default_emotes = list(
+		/singleton/emote/visible/twitch,
+		/singleton/emote/visible/twitch_v,
+		/singleton/emote/visible/look,
+		/singleton/emote/visible/stare,
+		/singleton/emote/audible/clack,
+		/singleton/emote/audible/click,
+		/singleton/emote/audible/chitter,
+		/singleton/emote/audible/shriek,
+		/singleton/emote/audible/hiss
+		)
+
+/mob/living/silicon/robot/drone/vaurca/Initialize()
+	. = ..()
+	default_language = GLOB.all_languages[LANGUAGE_VAURCA]
+
+	remove_language(LANGUAGE_ROBOT)
+	add_language(LANGUAGE_VAURCA, TRUE)
+	add_language(LANGUAGE_DRONE, FALSE)
+	add_language(LANGUAGE_ROBOT, FALSE)
+
+/mob/living/silicon/robot/drone/vaurca/welcome_drone()
+	to_chat(src, SPAN_NOTICE("<b>You are a bug.</b>"))
+
+/mob/living/silicon/robot/drone/vaurca/get_default_language()
+	if(default_language)
+		return default_language
+	return GLOB.all_languages[LANGUAGE_VAURCA]
